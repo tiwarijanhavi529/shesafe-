@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>SheSafe — Women Safety &amp; SOS</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="brand-wrap">
+        <span class="brand-dot"></span>
+        <span class="brand-title">SheSafe</span>
+      </div>
+      <div class="topbar-actions">
+        <button id="langToggleBtn" class="pill-btn" type="button">हिंदी</button>
+        <button id="darkToggleBtn" class="pill-btn" type="button" title="Toggle Dark Mode">☾</button>
+      </div>
+    </header>
+
+    <div id="offlineBanner" class="offline-banner hidden">
+      Offline — queued SOS updates will sync automatically
+    </div>
+
+    <main id="mainView" class="main-view"></main>
+
+    <nav id="bottomNav" class="bottom-nav hidden" aria-label="Primary navigation">
+      <button class="nav-btn active" data-tab="sos" type="button"><span>🚨</span><small data-i18n="tabSos">SOS</small></button>
+      <button class="nav-btn" data-tab="police" type="button"><span>🛡️</span><small data-i18n="tabPolice">Police</small></button>
+      <button class="nav-btn" data-tab="fakecall" type="button"><span>📞</span><small data-i18n="tabFakeCall">Fake Call</small></button>
+      <button class="nav-btn" data-tab="contacts" type="button"><span>👥</span><small data-i18n="tabContacts">Contacts</small></button>
+      <button class="nav-btn" data-tab="settings" type="button"><span>⚙️</span><small data-i18n="tabSettings">Settings</small></button>
+    </nav>
+  </div>
+
+  <!-- Fake Incoming Call Overlay -->
+  <div id="fakeCallModal" class="call-modal hidden" role="dialog" aria-modal="true">
+    <div class="call-top">
+      <div class="call-avatar">👤</div>
+      <h2 id="fakeCallerDisplay">Mom</h2>
+      <p id="fakeCallStatus">Incoming Voice Call...</p>
+    </div>
+    <div id="fakeCallRingingBtns" class="call-actions">
+      <button id="declineFakeBtn" class="round-call-btn decline" type="button">Decline</button>
+      <button id="acceptFakeBtn" class="round-call-btn accept" type="button">Accept</button>
+    </div>
+    <div id="fakeCallActiveBtns" class="call-actions hidden">
+      <button id="endFakeBtn" class="round-call-btn decline" type="button">End Call</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
