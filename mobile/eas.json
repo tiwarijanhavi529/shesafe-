@@ -20,7 +20,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://shesafe-api.onrender.com"
+        "EXPO_PUBLIC_API_URL": "https://shesafe-1-32o4.onrender.com"
       }
     },
     "production": {
@@ -28,7 +28,7 @@
         "buildType": "app-bundle"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://shesafe-api.onrender.com"
+        "EXPO_PUBLIC_API_URL": "https://shesafe-1-32o4.onrender.com"
       }
     }
   },
